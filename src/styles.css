@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Glory:ital,wght@0,100..800;1,100..800&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Playwrite+AU+QLD:wght@100..400&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+:root {
+  --accent-color-2: rgb(251, 7, 146);
+  --text-color: rgb(232, 243, 241);
+  --text-color-dark: rgb(0, 0, 0);
+  --accent-color-1:  rgb(251, 7, 243);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+  background-color: rgb(203, 213, 97);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Roboto Mono", monospace;
+  background-image: url(./assets/balloons_bcg.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.container {
+  background-color: rgba(38, 36, 43, 0.781);
+  color: var(--text-color);
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border: none;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: fit-content;
+  height: 50vh;
+  min-width: fit-content;
+  width: 50vw;
+  gap: 1rem;
+  padding: 2em;
+}
+
+.items-list {
+  width: 70%;
+}
+
+.items-list label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* optional space between checkbox and text */
+}
+
+.items-list li {
+  list-style: none;
+  background-color: rgb(36, 31, 41);
+  border-radius: 20px;
+  padding: 0.3em 0.8em;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.items-list li:hover {
+  cursor: pointer;
+}
+
+.items-list li input {
+  margin-right: 0.5em;
+}
+
+.delete-btn {
+  border: none;
+  padding: 2px 4px;
+  border-radius: 50px;
+  background-color: var(--accent-color-2);
+}
+
+.delete-btn:hover {
+  cursor: pointer;
+  background-color: var(--accent-color-1);
+}
+
+.bin-icon {
+  width: 2rem;
+  color: var(--text-color-dark);
+}
+
+
+
+.add-btn {
+  background-color: var(--accent-color-2);
+  color: var(--text-color);
+  border: none;
+  padding: 0 0.2rem;
+  border: none;
+  border-radius: 20px;
+  font-size: 1rem;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.add-btn:hover {
+  background-color: var(--accent-color-1);
+}
+
+.plus-icon {
+  width: 1.5rem;
+  color: black;
+}
+
+.add-btn:hover {
+  cursor: pointer;
+  color: var(--accent-color-1);
+}
+
+.new-item-form {
+  display: flex;
+  width: 80%;
+  justify-content: space-around;
+}
+.new-item-form label {
+  margin-right: 1rem;
+}
+.new-item-form input {
+  font-size: 1.2rem;
+  padding: 0.2rem 0;
+  border: none;
+  border-radius: 14px;
+  background-color: transparent;
+  border: 1px solid rgb(123, 118, 119);
+  color: var(--text-color);
+  width: 65%;
+}
+.form-row label {
+  font-size: 1.3rem;
+}
